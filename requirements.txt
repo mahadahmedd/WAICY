@@ -1,0 +1,8 @@
+# Veritas AI — Python dependencies
+# Install with: python -m pip install -r requirements.txt
+streamlit>=1.51,<2
+pandas>=2.0,<3
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+groq>=0.20,<2
+openai>=1.0,<3
